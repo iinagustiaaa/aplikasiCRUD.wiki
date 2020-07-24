@@ -1,5 +1,7 @@
 # Membuat tampilan CRUD dengan Codeigniter 3.
 
+(Sebelumnya saya sudah membuat menu login, tetapi ada masalah yang mengharuskan saya membuat menu login baru dan akhirnya hanya bisa menggunakan CI 3.jadi saya membuat dari awal lagi )
+
 ## Step #1. Persiapan
 Untuk membuat CRUD dengan Codeigniter dan Modal Bootstrap, inilah yang perlu Anda persiapkan:
 1.	Code Editor.
@@ -60,7 +62,7 @@ Sesudah membuat .htaccess dan menghilangkan index.php, langkah selanjutnya ke me
 
 Langkah selanjutnya kita membuat controlernya.Dengan membuka routes dan menganti setting routes dengan ‘auth’ Authentication.
 
-![11](https://user-images.githubusercontent.com/62319228/88361402-0f671a80-cda3-11ea-8fa0- ed26afbcac0e.png)
+![11](https://user-images.githubusercontent.com/62319228/88363434-3ffe8280-cdaa-11ea-93b2-25fe8e08e4c8.png)
 
 Lalu buat folder baru di menu controler yaitu. Dengan nama auth.
 
